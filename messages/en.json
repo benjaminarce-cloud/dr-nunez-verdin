@@ -8,120 +8,120 @@
     "logo": "{doctorName}",
     "links": [
       { "id": "procedures", "label": "Procedures" },
-      { "id": "about", "label": "About Me" },
+      { "id": "about", "label": "About" },
       { "id": "before-after", "label": "Before & After" },
       { "id": "contact", "label": "Contact" }
     ],
-    "cta": "Schedule consultation",
+    "cta": "Book a Consultation",
     "openMenu": "Open navigation menu",
     "closeMenu": "Close navigation menu"
   },
   "hero": {
     "eyebrow": "Plastic Surgery · Guadalajara",
-    "headline": "The finest version|of you,|with surgical precision.",
-    "subhead": "{doctorName}, {doctorTitle} at {clinic}. Private care at {hospital}, natural outcomes and high-specialty technique.",
-    "primaryCta": "Schedule consultation",
+    "headline": "Expert-led plastic surgery|in Guadalajara, Mexico|for natural, high-trust outcomes.",
+    "subhead": "{doctorName}, {doctorTitle} at {clinic}. Private care at {hospital}, focused on patient safety, ethics and refined results.",
+    "primaryCta": "Book a Consultation",
     "secondaryCta": "Explore procedures",
-    "trust": "100% confidential consultations",
+    "trust": "Confidential consultations and personalized planning",
     "imageAlt": "Portrait of {doctorName}",
     "statsLabels": {
-      "yearsExperience": "years of experience",
-      "boardCertified": "board certification",
-      "reviewScore": "patient rating"
+      "yearsExperience": "of experience",
+      "boardCertified": "specialty licenses",
+      "reviewScore": "Zapopan, Jalisco"
     }
   },
   "about": {
-    "eyebrow": "About me",
-    "title": "Facial and body surgery guided by high-specialty aesthetic judgment.",
+    "eyebrow": "About",
+    "title": "More than 25 years of surgical experience with respected training in Jalisco.",
     "paragraphs": [
-      "{doctorName} combines advanced surgical technique with individualized planning for realistic, harmonious outcomes.",
-      "Every protocol in my practice prioritizes safety, ethics and close follow-up from consultation through full recovery."
+      "{doctorName} graduated as a Medical Surgeon from Universidad de Guadalajara (1994) and trained at Antiguo Hospital Civil de Guadalajara \"Fray Antonio Alcalde\", later consolidating his practice in Puerta de Hierro.",
+      "He is affiliated with AMCPER (Mexican Association of Plastic, Aesthetic and Reconstructive Surgery) and CMCPER (Mexican Board of Plastic, Aesthetic and Reconstructive Surgery), supporting rigorous standards for safety, ethics and specialty practice."
     ],
     "imageAlt": "Portrait of {doctorName}",
-    "quote": "Excellent aesthetic surgery does not change who you are; it reveals who you have always been.",
+    "quote": "My philosophy is simple: natural-looking results, patient safety first, and surgical ethics guiding every decision.",
     "quoteAuthor": "{doctorShortName}"
   },
   "procedures": {
-    "eyebrow": "Surgical portfolio",
-    "title": "Procedures designed for sophisticated, natural-looking outcomes.",
-    "subtitle": "Facial and body options tailored to each patient's anatomy and goals.",
-    "learnMore": "Learn more",
+    "eyebrow": "Procedures",
+    "title": "Surgical and non-surgical options planned around your anatomy and goals.",
+    "subtitle": "Each recommendation follows an individualized consultation and medically responsible treatment plan.",
+    "learnMore": "Request Information",
     "imageAlt": "Reference image for {name}",
     "catalog": {
       "rinoplastia": {
         "name": "Rhinoplasty",
-        "description": "Functional and aesthetic refinement to improve proportion, breathing and facial balance."
-      },
-      "blefaroplastia": {
-        "name": "Blepharoplasty",
-        "description": "Eye contour rejuvenation for a rested, precise and refreshed expression."
-      },
-      "lifting-facial": {
-        "name": "Facelift",
-        "description": "Tissue repositioning to restore firmness and definition while preserving natural identity."
-      },
-      "liposuccion": {
-        "name": "Liposuction",
-        "description": "Selective body sculpting to refine silhouette transitions with controlled precision."
-      },
-      "mamoplastia-aumento": {
-        "name": "Breast Augmentation",
-        "description": "Customized projection and volume planning based on anatomy and aesthetic intent."
+        "description": "Refines nasal shape and, when needed, supports breathing function for balanced facial harmony."
       },
       "abdominoplastia": {
         "name": "Abdominoplasty",
-        "description": "Abdominal tightening with contour restoration and core support improvement."
+        "description": "Addresses abdominal laxity and excess skin to restore a firmer, more defined contour."
       },
-      "otoplastia": {
-        "name": "Otoplasty",
-        "description": "Conservative ear reshaping to harmonize form and position."
+      "liposuccion-lipoescultura": {
+        "name": "Liposuction and Body Contouring",
+        "description": "Targets localized fat deposits to refine proportions with smooth, natural transitions."
       },
-      "mentoplastia": {
-        "name": "Mentoplasty",
-        "description": "Chin definition designed to balance lower facial proportions."
+      "botox-acido-hialuronico": {
+        "name": "Botox and Hyaluronic Acid",
+        "description": "Non-surgical facial harmonization to soften lines and restore volume with subtle balance."
+      },
+      "mesoterapia": {
+        "name": "Mesotherapy",
+        "description": "Supports skin and soft tissue quality through physician-guided protocols tailored to each case."
+      },
+      "trasplante-cabello": {
+        "name": "Hair Transplant",
+        "description": "Redistributes follicular units to recover hair density with a natural aesthetic approach."
+      },
+      "cirugia-facial-estetica": {
+        "name": "Facial Aesthetic Surgery",
+        "description": "Combines facial techniques to rejuvenate and define while preserving personal identity."
+      },
+      "cirugia-reconstructiva": {
+        "name": "Reconstructive Surgery",
+        "description": "Treats functional and structural sequelae to restore form, function and quality of life."
       }
     }
   },
   "whyUs": {
-    "eyebrow": "Differentiators",
-    "title": "Clinical confidence at every stage of care.",
+    "eyebrow": "Why choose this practice",
+    "title": "Clear trust signals for patients traveling to Guadalajara for surgery.",
     "items": [
       {
-        "label": "International Certification",
-        "copy": "Protocols aligned with global standards in surgical safety and ethical practice."
+        "label": "25+ years of experience",
+        "copy": "Established clinical trajectory in plastic, aesthetic and reconstructive surgery since 1994."
       },
       {
-        "label": "Advanced Technology",
-        "copy": "Planning, operating room and recovery supported by contemporary surgical systems."
+        "label": "Verified specialty credentials",
+        "copy": "Dual licenses: professional license 2050454 and specialty license 3625979, plus AMCPER and CMCPER affiliation."
       },
       {
-        "label": "Personalized Care",
-        "copy": "Dedicated one-to-one guidance before, during and after each procedure."
+        "label": "Puerta de Hierro location",
+        "copy": "Consultations at NOVAPEL in Puerta de Hierro, one of Guadalajara's most recognized medical corridors."
       },
       {
-        "label": "Natural Results",
-        "copy": "Realistic goals that preserve facial and body identity with refined enhancement."
+        "label": "Bilingual consultations available",
+        "copy": "International patients can receive guidance in Spanish and English throughout the consultation process."
       }
     ]
   },
   "testimonials": {
-    "eyebrow": "Testimonials",
-    "title": "Real experiences from patients who trusted my practice.",
+    "eyebrow": "Patient feedback",
+    "title": "Public ratings show a strongly positive trend.",
     "items": [
       {
-        "quote": "The process was discreet, clear and deeply professional. My result looks elegant and natural.",
-        "name": "Mariana",
-        "procedure": "Rhinoplasty"
+        "quote": "Doctoralia feedback consistently highlights professionalism, ethics and clear communication.",
+        "name": "Verified patient reviews",
+        "procedure": "Overall care experience"
       },
       {
-        "quote": "I felt confident from the first visit. Post-op follow-up was outstanding.",
-        "name": "Daniela",
-        "procedure": "Breast Augmentation"
+        "quote": "Patients frequently describe close medical follow-up and confidence during decision-making.",
+        "name": "Verified patient reviews",
+        "procedure": "Pre-op and post-op care"
       },
       {
-        "quote": "Every decision was explained honestly. The result is exactly what I wanted.",
-        "name": "Fernanda",
-        "procedure": "Blepharoplasty"
+        "quote": "Review patterns emphasize realistic outcomes and a safety-first clinical approach.",
+        "name": "Verified patient reviews",
+        "procedure": "Aesthetic outcomes"
       }
     ]
   },
@@ -135,14 +135,14 @@
     "pairAlt": "{procedure} comparison",
     "items": [
       { "procedure": "Rhinoplasty" },
-      { "procedure": "Facelift" },
-      { "procedure": "Abdominoplasty" }
+      { "procedure": "Abdominoplasty" },
+      { "procedure": "Facial Aesthetic Surgery" }
     ],
     "caption": "Individual results may vary"
   },
   "contact": {
     "eyebrow": "Initial consultation",
-    "title": "Book your private assessment",
+    "title": "Book a Consultation",
     "subtitle": "Submit this form and {doctorShortName}'s office will contact you within one business day.",
     "form": {
       "fullName": "Full name",
@@ -152,7 +152,7 @@
       "procedure": "Procedure of interest",
       "procedurePlaceholder": "Select a procedure",
       "message": "Message",
-      "submit": "Request consultation",
+      "submit": "Request Information",
       "consoleLog": "Consultation payload (placeholder)"
     },
     "info": {
@@ -168,16 +168,16 @@
     }
   },
   "booking": {
-    "eyebrow": "Book with me",
-    "title": "Schedule your private consultation with {doctorName}.",
-    "subtitle": "Select your preferred appointment time and format directly in the online calendar.",
+    "eyebrow": "Schedule online",
+    "title": "Book your private consultation with {doctorName}.",
+    "subtitle": "Choose your preferred appointment time and format directly in the online calendar.",
     "languagesLabel": "Languages",
     "languageBadges": {
       "es": "ES",
       "en": "EN"
     },
     "reviews": "reviews",
-    "cta": "Book with {doctorShortName}",
+    "cta": "Book a Consultation with {doctorShortName}",
     "unavailable": "Booking unavailable",
     "close": "Close booking",
     "modalTitle": "Book with {doctorName}",
@@ -196,11 +196,11 @@
   },
   "footer": {
     "logo": "{doctorName}",
-    "tagline": "Premium personal-brand template for a plastic surgeon in Guadalajara.",
+    "tagline": "Plastic surgeon Guadalajara Mexico for international patients seeking high-trust care.",
     "quickLinksTitle": "Quick links",
     "quickLinks": [
       { "id": "procedures", "label": "Procedures" },
-      { "id": "about", "label": "About Me" },
+      { "id": "about", "label": "About" },
       { "id": "before-after", "label": "Before & After" },
       { "id": "contact", "label": "Contact" }
     ],
